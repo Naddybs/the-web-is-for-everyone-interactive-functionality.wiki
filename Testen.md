@@ -30,12 +30,12 @@ Een van de resultaten die ik kreeg was bijvoorbeeld van `Chrome 49 op Windows XP
 
 - Tot slot, bij het testen op `een verouderde versie van de Edge browser op Windows`, merkte ik dat de lay out niet mooi werd weergegeven en dat sommige CSS stijlen niet correct werden toegepast. Echter, de functionaliteit van het formulier en de POST verzoeken werkten zoals verwacht. Opmerkelijk was dat de sectie die standaard werd weergegeven, het click event op de knop overbodig maakte.
 
+<img width="1440" alt="Schermafbeelding 2024-04-05 om 05 07 18" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/f5d8c3a7-8e38-4666-9a76-f4a078b079fd">
+<img width="1440" alt="Schermafbeelding 2024-04-05 om 05 07 31" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/5e768f25-3663-4507-8d28-b6ee2ce6600a">
 
 ***
 ## Browser element support- using 'can i use'
 <details><summary>resultaten</summary>
-<img width="1440" alt="Schermafbeelding 2024-04-05 om 05 07 18" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/f5d8c3a7-8e38-4666-9a76-f4a078b079fd">
-<img width="1440" alt="Schermafbeelding 2024-04-05 om 05 07 31" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/5e768f25-3663-4507-8d28-b6ee2ce6600a">
 <img width="1440" alt="Schermafbeelding 2024-04-02 om 13 50 50" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/9dce91bf-104a-468c-8ce8-2920693d6f81">
 <img width="1440" alt="Schermafbeelding 2024-03-25 om 11 51 15" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/de3b0cb8-3f0b-4243-b9ef-6187ff3b9476">
 <img width="1424" alt="Schermafbeelding 2024-03-25 om 11 52 13" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/982a5b69-49c0-41e8-bc0e-22921376eb64">
