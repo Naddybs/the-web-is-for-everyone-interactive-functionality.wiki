@@ -68,3 +68,8 @@ app.post('/', (req, res) => {
 ```
 **Hier verwerk je het POST verzoek voor het toevoegen van beoordelingen. Je ontvangt vervolgens de beoordeling van het formulier, dan slaat deze op in de 'algemeen' array en stuurt het vervolgens een redirect naar de homepagina.**
 
+1. Hier definieer je een route voor het verwerken van POST verzoeken op de homepagina ('/'). Wanneer een gebruiker dan een formulier opstuurt op de homepagina, wordt deze functie uitgevoerd.
+2. Hierna log ik de inhoud van het formulier (req.body) in de console.
+3. De beoordeling die de gebruiker heeft achtergelaten wordt vervolgens toegevoegd aan de 'algemeen' array met behulp van de push methode.
+4. Tot slot stuur jw een redirect naar de homepagina om de gebruiker terug te sturen naar de pagina na het verzenden van het formulier.
+
