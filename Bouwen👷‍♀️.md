@@ -74,3 +74,58 @@ app.post('/', (req, res) => {
 4. Tot slot stuur jw een redirect naar de homepagina om de gebruiker terug te sturen naar de pagina na het verzenden van het formulier.
 
 ## Index.ejs 
+
+```I ndex.ejs
+    <section class="ranking-field">
+        <article class="beoordeling">
+            <h3>Beoordeel dit huis</h3>
+          <form id="scoreForm" action="/" method="POST">
+            <label>Algemene beoordeling</label>
+            <input type="range" min="0" max="10" value="0" name="algemeneBeoordeling" class="slider">
+            <span class="sliderValue">0</span>
+
+            <label>Locatie</label>
+            <input type="range" min="0" max="10" value="0" name="locatie" class="slider">
+            <span class="sliderValue">0</span>
+
+            <label>Prijs</label>
+            <input type="range" min="0" max="10" value="0" name="prijs" class="slider">
+            <span class="sliderValue">0</span>
+
+
+            <label>oppervlakte</label>
+            <input type="range" min="0" max="10" value="0" name="oppervlakte" class="slider">
+            <span class="sliderValue">0</span>
+
+            <label>Ligging</label>
+            <input type="range" min="0" max="10" value="0" name="ligging" class="slider">
+            <span class="sliderValue">0</span>
+
+            <label>Kamers</label>
+            <input type="range" min="0" max="10" value="0" name="kamers" class="slider">
+            <span class="sliderValue">0</span>
+          <button type="submit" class="submit-ranking">Verstuur beoordeling</button>
+            </form>
+      </article>
+```
+
+
+1. `<section class="ranking-field">`: Dit opent een sectie in de HTML met de class "ranking-field". Deze sectie bevat het formulier voor het beoordelen van een huis.
+
+2. `<article class="beoordeling">`: Dit opent een artikel binnen de sectie "ranking-field" met de class "beoordeling". Dit artikel bevat het formulier en andere elementen die te maken hebben met de beoordeling van een huis.
+
+3. `<h3>Beoordeel dit huis</h3>`: Dit is een kopje dat aangeeft waar het formulier over gaat, namelijk het beoordelen van een huis.
+
+4. `<form id="scoreForm" action="/" method="POST">`: Dit opent een formulier met de id "scoreForm" dat gegevens naar de server stuurt met de methode POST wanneer het wordt verzonden.
+
+5. `<label>Algemene beoordeling</label>`: Dit is een label voor het eerste beoordelingsaspect, namelijk de algemene beoordeling van het huis.
+
+6. `<input type="range" min="0" max="10" value="0" name="algemeneBeoordeling" class="slider">`: Dit is een schuifregelaar (slider) waarmee gebruikers een beoordeling kunnen geven op een schaal van 0 tot 10 voor het aspect "algemene beoordeling".
+
+7. `<span class="sliderValue">0</span>`: Dit is een span-element waarin de huidige waarde van de schuifregelaar wordt weergegeven. Het begint met de waarde 0.
+
+8. Dit patroon wordt herhaald voor de andere beoordelingsaspecten zoals "Locatie", "Prijs", "Oppervlakte", "Ligging" en "Kamers".
+
+9. `<button type="submit" class="submit-ranking">Verstuur beoordeling</button>`: Dit is een knop waarmee gebruikers hun beoordelingen kunnen verzenden naar de server. Wanneer erop wordt geklikt, wordt het formulier verzonden met alle ingevulde gegevens.
+
+Dit formulier stelt gebruikers in staat om verschillende aspecten van een huis te beoordelen door schuifregelaars te gebruiken en vervolgens hun beoordelingen te verzenden naar de server wanneer ze op de knop "Verstuur beoordeling" klikken.
