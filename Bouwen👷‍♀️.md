@@ -268,6 +268,9 @@ Thats when it all became clear to me why we do this...
 **`Overleg met de docent:`**
 Ik besprak mijn zorgen met mijn docent, en samen onderzochten we mogelijke oplossingen om ervoor te zorgen dat alle gebruikers toegang hebben tot de functionaliteit, ongeacht hun browser of apparaat. We kwamen tot de conclusie dat we de section met beoordelingen standaard zouden weergeven onder de sectie met huizen, zelfs als JavaScript niet beschikbaar was. Dit betekende dat alle gebruikers, inclusief degenen zonder JavaScript ondersteuning, de beoordelingen alsnog konden zien en gebruiken.
 
+<img width="700" alt="Schermafbeelding 2024-04-05 om 06 36 50" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/d79305a7-f066-493c-ae23-96cab8b712f8">
+
+
 **`Technische aanpak:`**
 Om dit te bereiken, plaatste ik de code die de show-hide-ranking class toevoegt aan de beoordelingssectie boven het click- event, en gebruikte ik alleen classList.add in plaats van classList.toggle. Hierdoor wordt de beoordelingssection altijd weergegeven, ongeacht de status van JavaScript. Als JavaScript beschikbaar is, kan de gebruiker de section echter nog steeds verbergen en weergeven door erop te klikken, dankzij de toggle-functionaliteit die wordt geactiveerd door het click- event.
 
