@@ -110,3 +110,37 @@ app.post('/', (req, res) => {
 9. `<button type="submit" class="submit-ranking">Verstuur beoordeling</button>`: Dit is een knop waarmee gebruikers hun beoordelingen kunnen verzenden naar de server. Wanneer erop wordt geklikt, wordt het formulier verzonden met alle ingevulde gegevens.
 
 **Dit formulier stelt gebruikers in staat om verschillende punten van een huis te beoordelen door sliders te gebruiken en vervolgens hun beoordelingen te verzenden naar de server wanneer ze op de knop "Verstuur beoordeling" klikken.**
+
+
+***
+
+
+**Dit stukje code zorgt ervoor dat beoordelingen worden weergegeven op de pagina, indien beschikbaar, en anders wordt een melding getoond dat er geen beoordelingen zijn ingevoerd.**
+``` HTML
+    <article class="uitkomsten-beoordeling">
+        <h3>Vergelijk de beoordelingen</h3>
+        <% if (algemeen.length > 0) { %>
+            <% algemeen.forEach(number =>{ %>
+                <li class="message">Cijfer algemeen: <%= number %></li>
+            <% }) %>
+        <% } else { %>
+            <li class="message">Cijfer algemeen: No number entered</li>
+        <% } %>
+      </article>
+    </section>
+<% }) %>
+```
+1. **`<article class="uitkomsten-beoordeling">`**: Dit is de section van de pagina waarin de beoordeling resultaten worden weergegeven.
+
+2. **`<% if (algemeen.length > 0) { %>`**: Dit controleert of er beoordelingen zijn om weer te geven. Als de lengte van de `algemeen` array groter is dan 0 (wat betekent dat er beoordelingen zijn), wordt de volgende code uitgevoerd. >>>
+
+3. **`<% algemeen.forEach(number =>{ %>`**: Dit loopt door elke beoordeling in de `algemeen` array en begint een loop om de beoordelingen weer te geven.
+
+4. **`<li class="message">Cijfer algemeen: <%= number %></li>`**: Dit creëert dan een listitem waarin het beoordelingscijfer wordt weergegeven in de section.
+
+5. **`<% } ) %>`**: Dit sluit de forEach loop af die door elke beoordeling in de `algemeen` array loopt.
+
+6. **`<% } else { %>`**: Dit deel van de code wordt uitgevoerd als er geen beoordelingen zijn om weer te geven.
+
+7. **`<li class="message">Cijfer algemeen: No number entered</li>`**: Hier wordt een lijstitem weergegeven met de melding "Geen nummer ingevoerd" om aan te geven dat er geen beoordelingen zijn.
+
