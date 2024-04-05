@@ -4,7 +4,8 @@ In deze fase heb ik de code stap voor stap uitgelegd, waarbij ik diep inga op de
 
 ### code conventies:
 <details>
-**Browsercompatibiliteit:** Het zorgen dat mijn website goed werkt in verschillende webbrowsers en op verschillende apparaten, door gebruik te maken van goede HTML, CSS en JavaScript- functies en het testen van de website op verschillende platforms.
+
+**Browsercompatibiliteit**:  Het zorgen dat mijn website goed werkt in verschillende webbrowsers en op verschillende apparaten, door gebruik te maken van goede HTML, CSS en JavaScript- functies en het testen van de website op verschillende platforms.
 
 **Consistente Structuur**: Mijn code is netjes gestructureerd met consistente inspringing, wat betekent dat het gemakkelijk te lezen en te begrijpen is.
 
