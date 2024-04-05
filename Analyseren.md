@@ -16,7 +16,7 @@ In deze fase hebben ik me gericht op` het principe van Progressive enhancement`,
 ### Waarom Progressive enhancement?
 Het doel van Progressive enhancement is om een inclusieve gebruikerservaring te bieden, waarbij rekening wordt gehouden met de diversiteit aan technologische mogelijkheden en beperkingen van eindgebruikers. Hierdoor wordt de website toegankelijk voor een breder publiek, en houd je dus ook daadwerkelijk rekening met de uiteindelijk eindgebruiker. Dat is denk ik toch echt het belangrijkste aspect tijdens het developen van websites. De belangen van de eindgebruiker staan centraal.
 
-## Toepassing op Project Funda Fase 2:
+## `Toepassing op Project Funda Fase 2:`
 _Ons project bij Funda Fase 2 richt zich op de volgende user story:_
 
 Het toevoegen van een beoordelingssysteem aan de lijst van opgeslagen huizen, waardoor gebruikers meer controle krijgen over hun bewaarde huizen. 
