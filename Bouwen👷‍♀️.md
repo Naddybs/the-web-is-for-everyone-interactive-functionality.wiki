@@ -144,3 +144,7 @@ app.post('/', (req, res) => {
 
 7. **`<li class="message">Cijfer algemeen: No number entered</li>`**: Hier wordt een lijstitem weergegeven met de melding "Geen nummer ingevoerd" om aan te geven dat er geen beoordelingen zijn.
 
+***
+### JavaScript, interactieve beoordelingsfunctionaliteit 
+
+**Deze code zorgt ervoor dat wanneer je op een knop klikt om een beoordeling toe te voegen, de sectie met de sliders voor die beoordelingen verschijnt. En wanneer je een slider beweegt, wordt de waarde ervan direct bijgewerkt. Zo kun je gemakkelijk de beoordelingen toevoegen en aanpassen voor elk huis.**
