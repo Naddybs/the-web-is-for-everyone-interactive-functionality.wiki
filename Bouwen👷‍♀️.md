@@ -199,6 +199,8 @@ Hier is de uitleg van de JavaScript-code die betrokken is bij het beheren van de
    - Wanneer er dan op een knop wordt geklikt, wordt er gezocht naar de sectie die het dichtst bij de knop ligt. Dit is de sectie waarin zowel de knop als de beoordelingssectie zich bevinden.
    - Vervolgens wordt de ranking section die direct na de parent section komt, geselecteerd en een specifieke class aan toegevoegd om deze te tonen of te verbergen.
 
+***
+
 3. **Selecteren van alle sliders**:
    - Hier worden alle sliders geselecteerd. Dit zijn de input elementen waarmee je de beoordelingen kunt instellen (bijv. algemene beoordeling, locatie, prijs, etc.).
    - Voor elke slider wordt een event listener toegevoegd die reageert op een invoer gebeurtenis.
@@ -206,3 +208,15 @@ Hier is de uitleg van de JavaScript-code die betrokken is bij het beheren van de
 4. **Toevoegen van een event listener voor elke slider**:
    - Voor elke slider wordt een event listener toegevoegd die reageert op een invoergebeurtenis, wat betekent dat de actie wordt geactiveerd wanneer de waarde van de slider verandert.
    - Wanneer de waarde van een slider verandert, wordt de tekst van het element dat direct naast de slider staat bijgewerkt om de nieuwe waarde weer te geven.
+
+***
+
+### `parentSection.nextElementSibling`:
+Dit stukje code zoekt naar het volgende element na de variabele `parentSection`, dat is de section die het huis en de beoordelingen bevat. De methode `nextElementSibling` zoekt naar het volgende HTML element na het geselecteerde element.
+-  Dus, in dit geval, als `parentSection` naar de section van het huis verwijst, zal `parentSection.nextElementSibling` naar de section van de beoordelingen verwijzen die na de section van het huis komt.
+
+### `slider.nextElementSibling`:
+Dit stukje code zoekt naar het volgende element na de variabele `slider`, dat is de slider die wordt gebruikt om de beoordelingen in te stellen. Net als hier boven zoekt de methode `nextElementSibling` naar het volgende HTML element na het geselecteerde element.
+-  Dus, in dit geval, als `slider` naar de slider verwijst, zal `slider.nextElementSibling` naar het volgende element na de slider verwijzen, wat in dit geval de span is die de huidige waarde van de slider weergeeft.
+
+**Samengevat, `parentSection.nextElementSibling` wordt gebruikt om de section van de beoordelingen te vinden die na de sectie van het huis komt, en `slider.nextElementSibling` wordt gebruikt om de span te vinden die de huidige waarde van de schuifregelaar weergeeft.**
