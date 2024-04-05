@@ -64,3 +64,10 @@ Wat me opviel, was dat de meeste elementen die ik heb gebruikt een hoge browser 
 Echter, een interessant punt dat ik ontdekte was dat de CSS selector, (&) nesting een score van 78 had. Hoewel dit nog steeds relatief hoog is, is het niet zo hoog als sommige andere elementen. Dit komt doordat het een nieuwere functie is die nog niet zo lang geleden is geïntroduceerd. Oudere versies van browsers hebben mogelijk geen volledige ondersteuning voor deze functie, waardoor de score iets lager is.
 
 Desondanks heb ik ervoor gekozen om CSS selector (&) nesting veel te gebruiken in mijn code omdat het een efficiënte manier is om CSS regels te schrijven, en je code DRY te houden. Omdat de score nog steeds redelijk hoog is, heb ik besloten om deze functie te blijven gebruiken.
+
+
+***
+### Code design review:
+
+<img width="1000" alt="Schermafbeelding 2024-04-05 om 06 20 55" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/7224348e-8e96-44f5-98b7-fad0e7bb573f">
+
