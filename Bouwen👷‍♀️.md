@@ -34,3 +34,5 @@ fetchJson(apiUrl).then((apiData) => {
 2. Vervolgens definieer je een URL (apiUrl) voor een specifieke API endpoint, waarvan het de JSON gegevens moet retourneren.
 3. Dan roep je de functie fetchJson aan met de apiUrl. Deze functie stuurt een HTTP verzoek naar de opgegeven URL en retourneert de gegevens als JSON.
 4. De .then() gebruik je om de gegevens te verwerken zodra ze beschikbaar zijn. Binnen deze functie log ik daarna de verkregen gegevens (apiData) in de console.
+
+
