@@ -2,11 +2,11 @@
 Tijdens deze fase heb ik mijn website getest om ervoor te zorgen dat deze goed werkt en gebruiksvriendelijk is. Ik heb een code design review gehouden om feedback te verzamelen en eventuele problemen op te lossen. Ik wilde er ook voor zorgen dat de website goed werkt op verschillende apparaten en browsers, inclusief oudere versies. 
 
 ***
-## Browser compatibility- introducing browser stack
+## `Browser compatibility- introducing browser stack`
 Tijdens deze fase heb ik gebruik gemaakt van de browserstack extensie om mijn website te testen op verschillende apparaten met verschillende browsers en versies. Dit is een belangrijke stap om ervoor te zorgen dat mijn website goed functioneert en er consistent uitziet op verschillende platformen. 
 > This is the moment i was humbled..
 
-### Resultaten
+### `Resultaten`
 Een van de resultaten die ik kreeg was bijvoorbeeld van `Chrome 49 op Windows XP`. Hier ontdekte ik dat JavaScript niet werd ondersteund. Dit betekende dat de interactieve functionaliteit van de website niet beschikbaar was voor gebruikers op dit specifieke apparaat en browser combinatie. Dit had ook invloed op de weergave van de input gegevens, omdat ik deze functionaliteit ook met JavaScript had gebouwd. Hoewel POST verzoeken nog steeds werkten en gegevens konden worden verzonden en ontvangen door de server, was de lay out van de website niet correct.
 
 <details><summary>Resultaat</summary>
@@ -67,7 +67,7 @@ Desondanks heb ik ervoor gekozen om CSS selector (&) nesting veel te gebruiken i
 
 
 ***
-### Code design review:
+### `Code design review:`
 
 <img width="1000" alt="Schermafbeelding 2024-04-05 om 06 20 55" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/7224348e-8e96-44f5-98b7-fad0e7bb573f">
 
