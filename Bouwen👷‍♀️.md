@@ -110,9 +110,9 @@ app.post('/', (req, res) => {
 ```
 
 
-1. `<section class="ranking-field">`: Dit opent een section met de class "ranking-field". Deze section bevat het formulier voor het beoordelen van een huis.
+1. `<section class="ranking-field">`: Dit is een section met de class "ranking-field". Deze section bevat het formulier voor het beoordelen van een huis.
 
-2. `<form id="scoreForm" action="/" method="POST">`: Dit opent een formulier met de id "scoreForm" dat gegevens naar de server stuurt met de methode POST wanneer het wordt verzonden.
+2. `<form id="scoreForm" action="/" method="POST">`: Dit is een formulier met de id "scoreForm" dat gegevens naar de server stuurt met de methode POST wanneer het wordt verzonden.
 
 5. `<label>Algemene beoordeling</label>`: Dit is een label voor het eerste beoordelingspunt namelijk de algemene beoordeling van het huis.
 
