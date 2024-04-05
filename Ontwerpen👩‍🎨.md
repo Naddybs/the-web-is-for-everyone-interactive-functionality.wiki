@@ -11,7 +11,7 @@ Ik ben begonnen met het ontwerpen van een webpagina met functionaliteit om beoor
 
 ***
 
-###` Breakdown & wireflow`
+### ` Breakdown & wireflow`
 <img width="900" alt="Schermafbeelding 2024-04-05 om 02 00 33" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/5b0d4f1f-c5dd-422c-988c-7a75aa5f06c1">
 
 <img width="900" alt="Schermafbeelding 2024-04-05 om 06 37 09" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/684a7e8b-194f-402d-9441-e5a0dc066013">
