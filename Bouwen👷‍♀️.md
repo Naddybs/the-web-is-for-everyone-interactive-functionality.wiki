@@ -243,7 +243,7 @@ Dit stukje code zoekt naar het volgende element na de variabele `slider`, dat is
 ## `Hoe heb ik uiteindelijk progressive enhancement toegepast in de bouwfase?`
 _Progressive enhancement tijdens de bouwfase is een belangrijk principe van webdev, omdat het ervoor zorgt dat gebruikers met verschillende browsers en apparaten toegang hebben tot de core functionality van een website, zelfs als ze geen geavanceerde technologieën zoals JavaScript ondersteunen. Hier is hoe ik progressive enhancement heb toegepast tijdens de bouwfase:_
 
-**`Identificeren van het probleem:`**
+**`Probleem identificeren`**
 Toen ik begon met het bouwen en testen van mijn website, realiseerde ik me dat de functionaliteit die ik wilde implementeren, niet zou werken op browsers die geen JavaScript ondersteunen. Dit betekende dat sommige gebruikers het hoofddoel van mijn website niet zouden kunnen bereiken. Dit realiseerde ik me nadat ik mijn website opende op een ander toestel en ik erachter kwam dat mijn site opeens geen inhoud meer had..
 
 <img width="420" alt="Schermafbeelding 2024-04-05 om 04 00 47" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/2bfa0c2e-c134-4871-8b59-1a46dbec39ec">
