@@ -73,3 +73,4 @@ app.post('/', (req, res) => {
 3. De beoordeling die de gebruiker heeft achtergelaten wordt vervolgens toegevoegd aan de 'algemeen' array met behulp van de push methode.
 4. Tot slot stuur jw een redirect naar de homepagina om de gebruiker terug te sturen naar de pagina na het verzenden van het formulier.
 
+## Index.ejs 
