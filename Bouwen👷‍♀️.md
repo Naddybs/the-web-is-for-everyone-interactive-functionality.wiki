@@ -5,6 +5,9 @@ In deze fase heb ik de code stap voor stap uitgelegd, waarbij ik diep inga op de
 ### code conventies:
 **Browsercompatibiliteit:** Het zorgen dat mijn website goed werkt in verschillende webbrowsers en op verschillende apparaten, door gebruik te maken van goede HTML, CSS en JavaScript- functies en het testen van de website op verschillende platforms.
 
+**Comments**: Voeg commentaar toe aan de code om te verklaren/uit te leggen wat het doet. Dit helpt jou en andere om je code te begrijpen.
+
+
 ***
 ### `Ik heb allereerst een server opgezet en gestart. Hiervoor heb ik een paar stappen ondernomen`;
 * `Importeren van Express:`
