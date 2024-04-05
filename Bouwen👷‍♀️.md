@@ -16,8 +16,6 @@ Hier geef je aan dat de server de 'public' map moet gebruiken voor het serveren 
 Dit stelt de server in om gemakkelijker te werken met request data, zoals gegevens die zijn verzonden via formulieren.
 * `De poort instellen om je server op te starten`
 
-In deze "wiki" leg ik uitgebreider uit hoe ik dit doe en wat alles inhoudt.
-
 ### fetchJson Importeren en Gebruiken:
 
 ``` javascript
@@ -30,11 +28,12 @@ fetchJson(apiUrl).then((apiData) => {
 ```
 **Hier haal ik de gegevens op van een externe API met behulp van de fetchJson functie. Vervolgens log ik de verkregen data in de console.**
 
+<details><summary>Uitgebreider uitgelegd</summary>
 1. Je importeert de functie fetchJson uit een apart bestand genaamd 'fetch-json.js', dat zich bevindt in de 'helpers' map van mijn project.
 2. Vervolgens definieer je een URL (apiUrl) voor een specifieke API endpoint, waarvan het de JSON gegevens moet retourneren.
 3. Dan roep je de functie fetchJson aan met de apiUrl. Deze functie stuurt een HTTP verzoek naar de opgegeven URL en retourneert de gegevens als JSON.
 4. De .then() gebruik je om de gegevens te verwerken zodra ze beschikbaar zijn. Binnen deze functie log ik daarna de verkregen gegevens (apiData) in de console.
-
+</details>
 ### Array voor Beoordelingen Aanmaken:
 
 ``` javascript
@@ -55,9 +54,11 @@ app.get('/', function (request, response) {
 ```
 **Ik definieer een route voor de homepagina waarbij ik de verkregen data van de API doorgeef aan de EJS template om deze te renderen.**
 
+<details><summary>Uitgebreider uitgelegd</summary>
 1. Hier definieer je een route voor de homepagina ('/'). Wanneer een gebruiker naar de homepagina navigeert, wordt deze functie uitgevoerd.
 2. Binnen deze functie roep je de fetchJson functie aan om gegevens op te halen van de externe API en vervolgens render je de index.ejs met deze gegevens.
 3. Je geeft de verkregen huizen en de 'algemeen' array door aan de template, zodat deze informatie kan worden gebruikt bij het renderen van de pagina.
+</details>
 
 ### POST Request voor Beoordelingen Verwerken:
 
@@ -74,10 +75,12 @@ app.post('/', (req, res) => {
 ```
 **Hier verwerk je het POST verzoek voor het toevoegen van beoordelingen. Je ontvangt vervolgens de beoordeling van het formulier, dan slaat deze op in de 'algemeen' array en stuurt het vervolgens een redirect naar de homepagina.**
 
+<details><summary>Uitgebreider uitgelegd</summary>
 1. Hier definieer je een route voor het verwerken van POST verzoeken op de homepagina ('/'). Wanneer een gebruiker dan een formulier opstuurt op de homepagina, wordt deze functie uitgevoerd.
 2. Hierna log ik de inhoud van het formulier (req.body) in de console.
 3. De beoordeling die de gebruiker heeft achtergelaten wordt vervolgens toegevoegd aan de 'algemeen' array met behulp van de push methode.
 4. Tot slot stuur jw een redirect naar de homepagina om de gebruiker terug te sturen naar de pagina na het verzenden van het formulier.
+</details>
 
 <img width="800" alt="Schermafbeelding 2024-04-05 om 04 35 22" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/04620640-a2db-4bb8-8fe7-1121ace7dd82">
 
@@ -103,7 +106,7 @@ app.post('/', (req, res) => {
       </article>
 ```
 
-
+<details><summary>Uitgebreider uitgelegd</summary>
 1. `<section class="ranking-field">`: Dit is een section met de class "ranking-field". Deze section bevat het formulier voor het beoordelen van een huis.
 
 2. `<form id="scoreForm" action="/" method="POST">`: Dit is een formulier met de id "scoreForm" dat gegevens naar de server stuurt met de methode POST wanneer het wordt verzonden.
@@ -117,6 +120,7 @@ app.post('/', (req, res) => {
 > Dit patroon wordt herhaald voor de andere beoordelingspunten zoals "Locatie", "Prijs", "Oppervlakte", "Ligging" en "Kamers".
 
 9. `<button type="submit" class="submit-ranking">Verstuur beoordeling</button>`: Dit is een knop waarmee gebruikers hun beoordelingen kunnen verzenden naar de server. Wanneer erop wordt geklikt, wordt het formulier verzonden met alle ingevulde gegevens.
+</details>
 
 **Dit formulier stelt gebruikers in staat om verschillende punten van een huis te beoordelen door sliders te gebruiken en vervolgens hun beoordelingen te verzenden naar de server wanneer ze op de knop "Verstuur beoordeling" klikken.**
 
