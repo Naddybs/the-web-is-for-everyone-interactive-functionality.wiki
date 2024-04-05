@@ -18,3 +18,15 @@ Dit stelt de server in om gemakkelijker te werken met request data, zoals gegeve
 
 In deze "wiki" leg ik uitgebreider uit hoe ik dit doe en wat alles inhoudt.
 
+### fetchJson Importeren en Gebruiken:
+
+``` javascript
+import fetchJson from './helpers/fetch-json.js';
+const apiUrl = `https://fdnd-agency.directus.app/items/f_list/${9}?fields=*.*.*`;
+
+fetchJson(apiUrl).then((apiData) => {
+    console.log(apiData);
+});
+```
+Hier haal ik de gegevens op van een externe API met behulp van de fetchJson functie. Vervolgens log ik de verkregen data in de console.
+
