@@ -220,3 +220,26 @@ Dit stukje code zoekt naar het volgende element na de variabele `slider`, dat is
 -  Dus, in dit geval, als `slider` naar de slider verwijst, zal `slider.nextElementSibling` naar het volgende element na de slider verwijzen, wat in dit geval de span is die de huidige waarde van de slider weergeeft.
 
 **Samengevat, `parentSection.nextElementSibling` wordt gebruikt om de section van de beoordelingen te vinden die na de sectie van het huis komt, en `slider.nextElementSibling` wordt gebruikt om de span te vinden die de huidige waarde van de schuifregelaar weergeeft.**
+
+
+***
+
+## `Hoe heb ik uiteindelijk progressive enhancement toegepast in de bouwfase?`
+_Progressive enhancement tijdens de bouwfase is een belangrijk principe van webdev, omdat het ervoor zorgt dat gebruikers met verschillende browsers en apparaten toegang hebben tot de core functionality van een website, zelfs als ze geen geavanceerde technologieën zoals JavaScript ondersteunen. Hier is hoe ik progressive enhancement heb toegepast tijdens de bouwfase:_
+
+**Identificeren van het probleem:**
+Toen ik begon met het bouwen en testen van mijn website, realiseerde ik me dat de functionaliteit die ik wilde implementeren, niet zou werken op browsers die geen JavaScript ondersteunen. Dit betekende dat sommige gebruikers het hoofddoel van mijn website niet zouden kunnen bereiken. Dit realiseerde ik me nadat ik mijn website opende op een ander toestel en ik erachter kwam dat mijn site opeens geen inhoud meer had..
+
+<img width="420" alt="Schermafbeelding 2024-04-05 om 04 00 47" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/2bfa0c2e-c134-4871-8b59-1a46dbec39ec">
+
+Thats when it all became clear to me why we do this...
+
+**Overleg met de docent:**
+Ik besprak mijn zorgen met mijn docent, en samen onderzochten we mogelijke oplossingen om ervoor te zorgen dat alle gebruikers toegang hebben tot de functionaliteit, ongeacht hun browser of apparaat. We kwamen tot de conclusie dat we de section met beoordelingen standaard zouden weergeven onder de sectie met huizen, zelfs als JavaScript niet beschikbaar was. Dit betekende dat alle gebruikers, inclusief degenen zonder JavaScript ondersteuning, de beoordelingen alsnog konden zien en gebruiken.
+
+**Technische aanpak:**
+Om dit te bereiken, plaatste ik de code die de show-hide-ranking class toevoegt aan de beoordelingssectie boven het click- event, en gebruikte ik alleen classList.add in plaats van classList.toggle. Hierdoor wordt de beoordelingssection altijd weergegeven, ongeacht de status van JavaScript. Als JavaScript beschikbaar is, kan de gebruiker de section echter nog steeds verbergen en weergeven door erop te klikken, dankzij de toggle-functionaliteit die wordt geactiveerd door het click- event.
+
+
+
+
