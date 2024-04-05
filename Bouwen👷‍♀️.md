@@ -199,6 +199,9 @@ Hier is de uitleg van de JavaScript-code die betrokken is bij het beheren van de
    - Wanneer er dan op een knop wordt geklikt, wordt er gezocht naar de sectie die het dichtst bij de knop ligt. Dit is de sectie waarin zowel de knop als de beoordelingssectie zich bevinden.
    - Vervolgens wordt de ranking section die direct na de parent section komt, geselecteerd en een specifieke class aan toegevoegd om deze te tonen of te verbergen.
 
+<img width="800" alt="Schermafbeelding 2024-04-05 om 04 11 10" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/4838d133-ad37-4a5b-8e88-d5258d7946ff">
+
+
 ***
 
 3. ### `Selecteren van alle sliders`:
@@ -208,6 +211,8 @@ Hier is de uitleg van de JavaScript-code die betrokken is bij het beheren van de
 4. ### `Toevoegen van een event listener voor elke slider`:
    - Voor elke slider wordt een event listener toegevoegd die reageert op een invoergebeurtenis, wat betekent dat de actie wordt geactiveerd wanneer de waarde van de slider verandert.
    - Wanneer de waarde van een slider verandert, wordt de tekst van het element dat direct naast de slider staat bijgewerkt om de nieuwe waarde weer te geven.
+
+<img width="800" alt="Schermafbeelding 2024-04-05 om 04 14 23" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/bb22d4c1-e590-4fc9-860f-b783c4364f28">
 
 ***
 
