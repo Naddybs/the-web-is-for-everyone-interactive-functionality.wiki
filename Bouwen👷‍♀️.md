@@ -57,5 +57,14 @@ app.get('/', function (request, response) {
 2. Binnen deze functie roep je de fetchJson functie aan om gegevens op te halen van de externe API en vervolgens render je de index.ejs met deze gegevens.
 3. Je geeft de verkregen huizen en de 'algemeen' array door aan de template, zodat deze informatie kan worden gebruikt bij het renderen van de pagina.
 
+### POST Request voor Beoordelingen Verwerken:
 
+javascript
+app.post('/', (req, res) => {
+    console.log(req.body);
+    algemeen.push(req.body.algemeneBeoordeling);
+    res.redirect(303, '/');
+});
+```
+Hier verwerk je het POST verzoek voor het toevoegen van beoordelingen. Je ontvangt vervolgens de beoordeling van het formulier, dan slaat deze op in de 'algemeen' array en stuurt het vervolgens een redirect naar de homepagina.
 
