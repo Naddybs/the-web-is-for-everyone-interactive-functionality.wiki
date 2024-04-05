@@ -84,22 +84,7 @@ app.post('/', (req, res) => {
             <input type="range" min="0" max="10" value="0" name="algemeneBeoordeling" class="slider">
             <span class="sliderValue">0</span>
 
-            <label>Locatie</label>
-            <input type="range" min="0" max="10" value="0" name="locatie" class="slider">
-            <span class="sliderValue">0</span>
-
-            <label>Prijs</label>
-            <input type="range" min="0" max="10" value="0" name="prijs" class="slider">
-            <span class="sliderValue">0</span>
-
-
-            <label>oppervlakte</label>
-            <input type="range" min="0" max="10" value="0" name="oppervlakte" class="slider">
-            <span class="sliderValue">0</span>
-
-            <label>Ligging</label>
-            <input type="range" min="0" max="10" value="0" name="ligging" class="slider">
-            <span class="sliderValue">0</span>
+(...andere punten)
 
             <label>Kamers</label>
             <input type="range" min="0" max="10" value="0" name="kamers" class="slider">
@@ -120,7 +105,7 @@ app.post('/', (req, res) => {
 
 7. `<span class="sliderValue">0</span>`: Dit is een span element waarin de huidige waarde van de slider wordt weergegeven. Het begint met de waarde 0.
 
-Dit patroon wordt herhaald voor de andere beoordelingspunten zoals "Locatie", "Prijs", "Oppervlakte", "Ligging" en "Kamers".
+> Dit patroon wordt herhaald voor de andere beoordelingspunten zoals "Locatie", "Prijs", "Oppervlakte", "Ligging" en "Kamers".
 
 9. `<button type="submit" class="submit-ranking">Verstuur beoordeling</button>`: Dit is een knop waarmee gebruikers hun beoordelingen kunnen verzenden naar de server. Wanneer erop wordt geklikt, wordt het formulier verzonden met alle ingevulde gegevens.
 
