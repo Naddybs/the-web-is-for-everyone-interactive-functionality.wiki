@@ -34,3 +34,15 @@ Tot slot, bij het testen op `een verouderde versie van de Edge browser op Window
 
 <img width="1440" alt="Schermafbeelding 2024-04-05 om 05 07 31" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/5e768f25-3663-4507-8d28-b6ee2ce6600a">
 
+<img width="1440" alt="Schermafbeelding 2024-04-02 om 13 50 50" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/9dce91bf-104a-468c-8ce8-2920693d6f81">
+
+<img width="1440" alt="Schermafbeelding 2024-03-25 om 11 51 15" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/de3b0cb8-3f0b-4243-b9ef-6187ff3b9476">
+<img width="1424" alt="Schermafbeelding 2024-03-25 om 11 52 13" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/982a5b69-49c0-41e8-bc0e-22921376eb64">
+<img width="1400" alt="Schermafbeelding 2024-03-27 om 08 00 26" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/39af2c61-9b92-4c60-8f29-47d02972d3e6">
+<img width="1440" alt="Schermafbeelding 2024-03-27 om 08 08 06" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/060b14f8-d2af-43f9-8a18-aafdab98422e">
+<img width="1434" alt="Schermafbeelding 2024-04-02 om 03 28 19" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/2a085f9d-0f49-43b5-a696-cab8a7656e59">
+<img width="1431" alt="Schermafbeelding 2024-04-02 om 03 28 36" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-fun
+<img width="1428" alt="Schermafbeelding 2024-04-02 om 03 29 28" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/5ca0cdc6-bd41-4ab5-94a4-7529513daf49">
+ctionality/assets/144009698/24906d97-bfd7-4d38-9325-af2f32a29878">
+<img width="1434" alt="Schermafbeelding 2024-04-02 om 03 30 10" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/80d0fd70-00ac-48f6-9228-fb2c2448290e">
+<img width="1424" alt="Schermafbeelding 2024-04-02 om 03 31 14" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/94708cd4-e04f-4173-a722-36240896e168">
