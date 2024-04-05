@@ -114,7 +114,7 @@ app.post('/', (req, res) => {
 
 ***
 
-
+### Beoordelingsresultaten weergeven, if else statement
 **Dit stukje code zorgt ervoor dat beoordelingen worden weergegeven op de pagina, indien beschikbaar, en anders wordt een melding getoond dat er geen beoordelingen zijn ingevoerd.**
 ``` HTML
     <article class="uitkomsten-beoordeling">
