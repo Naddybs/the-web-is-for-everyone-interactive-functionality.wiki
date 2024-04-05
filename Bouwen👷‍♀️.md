@@ -59,12 +59,12 @@ app.get('/', function (request, response) {
 
 ### POST Request voor Beoordelingen Verwerken:
 
-javascript
+``` javascript
 app.post('/', (req, res) => {
     console.log(req.body);
     algemeen.push(req.body.algemeneBeoordeling);
     res.redirect(303, '/');
 });
 ```
-Hier verwerk je het POST verzoek voor het toevoegen van beoordelingen. Je ontvangt vervolgens de beoordeling van het formulier, dan slaat deze op in de 'algemeen' array en stuurt het vervolgens een redirect naar de homepagina.
+**Hier verwerk je het POST verzoek voor het toevoegen van beoordelingen. Je ontvangt vervolgens de beoordeling van het formulier, dan slaat deze op in de 'algemeen' array en stuurt het vervolgens een redirect naar de homepagina.**
 
