@@ -144,6 +144,8 @@ app.post('/', (req, res) => {
 
 7. **`<li class="message">Cijfer algemeen: No number entered</li>`**: Hier wordt een lijstitem weergegeven met de melding "Geen nummer ingevoerd" om aan te geven dat er geen beoordelingen zijn.
 
+<img width="903" alt="Schermafbeelding 2024-04-05 om 04 18 11" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/c9fb376f-8d98-4dd0-bab1-ed7cfd532048">
+
 ***
 ### JavaScript, interactieve beoordelingsfunctionaliteit 
 
