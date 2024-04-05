@@ -61,9 +61,13 @@ app.get('/', function (request, response) {
 
 ``` javascript
 app.post('/', (req, res) => {
+    // req.body bevat de data van het formulier
     console.log(req.body);
     algemeen.push(req.body.algemeneBeoordeling);
-    res.redirect(303, '/');
+    // Verwerk de data hier (bijvoorbeeld opslaan in een database)
+    // Stuur een response terug, zoals een redirect of een boodschap
+    res.redirect(303,'/');
+    console.log('Beoordeling opgeslagen');
 });
 ```
 **Hier verwerk je het POST verzoek voor het toevoegen van beoordelingen. Je ontvangt vervolgens de beoordeling van het formulier, dan slaat deze op in de 'algemeen' array en stuurt het vervolgens een redirect naar de homepagina.**
@@ -72,6 +76,9 @@ app.post('/', (req, res) => {
 2. Hierna log ik de inhoud van het formulier (req.body) in de console.
 3. De beoordeling die de gebruiker heeft achtergelaten wordt vervolgens toegevoegd aan de 'algemeen' array met behulp van de push methode.
 4. Tot slot stuur jw een redirect naar de homepagina om de gebruiker terug te sturen naar de pagina na het verzenden van het formulier.
+
+<img width="800" alt="Schermafbeelding 2024-04-05 om 04 35 22" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/04620640-a2db-4bb8-8fe7-1121ace7dd82">
+
 
 ## Index.ejs 
 
