@@ -11,7 +11,8 @@ Een van de resultaten die ik kreeg was bijvoorbeeld van `Chrome 49 op Windows XP
 
 <img width="1440" alt="Schermafbeelding 2024-04-05 om 05 08 27" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/e44e3c89-291b-4829-b8e0-95979b828bcc">
 
-<img width="1440" alt="Schermafbeelding 2024-04-05 om 05 07 31" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/63f61439-4c15-4751-9715-6374a5776fe5">
+<img width="1440" alt="Schermafbeelding 2024-04-05 om 05 08 56" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/1e9b3084-2c24-4994-9d5a-083c782741bb">
+
 
 Een ander voorbeeld is de test met` Chrome op een iPad Mini uit 2021`. Hier werkte de interactie met JavaScript goed en was de functionaliteit van de website beschikbaar. Echter was de lay out van de website niet helemaal juist en de styling was niet perfect. Dit kan te maken hebben met de verschillen in schermgrootte...
 
