@@ -9,30 +9,34 @@ Tijdens deze fase heb ik gebruik gemaakt van de browserstack extensie om mijn we
 ### Resultaten
 Een van de resultaten die ik kreeg was bijvoorbeeld van `Chrome 49 op Windows XP`. Hier ontdekte ik dat JavaScript niet werd ondersteund. Dit betekende dat de interactieve functionaliteit van de website niet beschikbaar was voor gebruikers op dit specifieke apparaat en browser combinatie. Dit had ook invloed op de weergave van de input gegevens, omdat ik deze functionaliteit ook met JavaScript had gebouwd. Hoewel POST verzoeken nog steeds werkten en gegevens konden worden verzonden en ontvangen door de server, was de lay out van de website niet correct.
 
+<details><summary>Resultaat</summary>
 <img width="1440" alt="Schermafbeelding 2024-04-05 om 05 08 27" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/e44e3c89-291b-4829-b8e0-95979b828bcc">
 
 <img width="1440" alt="Schermafbeelding 2024-04-05 om 05 08 56" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/1e9b3084-2c24-4994-9d5a-083c782741bb">
-
+</details>
 
 - Een ander voorbeeld is de test met` Chrome op een iPad Mini uit 2021`. Hier werkte de interactie met JavaScript goed en was de functionaliteit van de website beschikbaar. Echter was de lay out van de website niet helemaal juist en de styling was niet perfect. Dit kan te maken hebben met de verschillen in schermgrootte...
 
+<details><summary>Resultaat</summary>
 ![Uploading Schermafbeelding 2024-04-05 om 05.06.17.png…]()
 
 <img width="1440" alt="Schermafbeelding 2024-04-05 om 05 05 56" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/8557763b-47dd-4111-a752-efe2580415c3">
-
+</details>
 - Bij de test met `een Samsung Galaxy A11` was de interactie met JavaScript ook in orde, maar bleken de responsiveness en de lay out van de website nog steeds niet perfect te zijn. Dit kan wijzen op problemen met het optimaliseren van de website voor verschillende schermformaten en apparaten.
 > Im sensing a patern 🤡
 
+<details><summary>Resultaat</summary>
 <img width="1440" alt="Schermafbeelding 2024-04-05 om 05 03 27" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/21065e9d-4df4-4a50-ba41-3e32a9ee2fdd">
 
 <img width="1440" alt="Schermafbeelding 2024-04-05 om 05 03 40" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/37c143ec-4b72-4501-ad9e-19bbbbeb2344">
-
+</details>
 
 - Tot slot, bij het testen op `een verouderde versie van de Edge browser op Windows`, merkte ik dat de lay out niet mooi werd weergegeven en dat sommige CSS stijlen niet correct werden toegepast. Echter, de functionaliteit van het formulier en de POST verzoeken werkten zoals verwacht. Opmerkelijk was dat de sectie die standaard werd weergegeven, het click event op de knop overbodig maakte.
 
+<details><summary>Resultaat</summary>
 <img width="1440" alt="Schermafbeelding 2024-04-05 om 05 07 18" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/f5d8c3a7-8e38-4666-9a76-f4a078b079fd">
 <img width="1440" alt="Schermafbeelding 2024-04-05 om 05 07 31" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/5e768f25-3663-4507-8d28-b6ee2ce6600a">
-
+</details>
 ***
 ## Browser element support- using 'can i use'
 <details><summary>resultaten</summary>
