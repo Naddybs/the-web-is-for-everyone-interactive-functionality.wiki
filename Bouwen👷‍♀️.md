@@ -38,7 +38,6 @@ fetchJson(apiUrl).then((apiData) => {
 ### Array voor Beoordelingen Aanmaken:
 
 ``` javascript
-Copy code
 const algemeen = [];
 ```
 **Hier maak ik een lege array genaamd 'algemeen' aan om de beoordelingen van gebruikers op te slaan.**
@@ -46,7 +45,6 @@ const algemeen = [];
 ### Route voor Homepagina Definiëren:
 
 ``` javascript
-Copy code
 app.get('/', function (request, response) {
     fetchJson(apiUrl).then((apiData) => {
         response.render('index.ejs', { houses: apiData.data.houses, algemeen: algemeen });
