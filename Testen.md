@@ -42,5 +42,4 @@ Tot slot, bij het testen op `een verouderde versie van de Edge browser op Window
 <img width="1440" alt="Schermafbeelding 2024-03-27 om 08 08 06" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/060b14f8-d2af-43f9-8a18-aafdab98422e">
 <img width="1434" alt="Schermafbeelding 2024-04-02 om 03 28 19" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/2a085f9d-0f49-43b5-a696-cab8a7656e59">
 <img width="1431" alt="Schermafbeelding 2024-04-02 om 03 28 36" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-fun
-<img width="1428" alt="Schermafbeelding 2024-04-02 om 03 29 28" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-
-<img width="1434" alt="Schermafbeelding 2024-04-02 om 03 30 10" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/80d0fd70-00ac-48f6-9228-fb2c2448290e">
+
