@@ -3,10 +3,28 @@
 In deze fase heb ik de code stap voor stap uitgelegd, waarbij ik diep inga op de interactie en het maken van een POST verzoek. Ik heb er uiteindelijk voor gezorgd dat de code en het design zijn afgestemd op de verschillende lagen van Progressive Enhancement. Dit betekent dat ik nadat ik me meer heb verdiept op progressive enhancement ik eerst een HTML structuur heb gemaakt, vervolgens een CSS stijl heb toegevoegd met daarin de beoordelingssectie weergegeven, en daarna een stap verder ben gegaan door deze sectie te tonen en te verbergen met behulp van een knop. Ik heb ervoor gezorgd dat zelfs als een gebruiker geen JavaScript heeft ingeschakeld op zijn browser of apparaat, hij nog steeds een beoordeling kan achterlaten doordat de sectie standaard wordt weergegeven. 
 
 ### code conventies:
+<details>
 **Browsercompatibiliteit:** Het zorgen dat mijn website goed werkt in verschillende webbrowsers en op verschillende apparaten, door gebruik te maken van goede HTML, CSS en JavaScript- functies en het testen van de website op verschillende platforms.
+
+*Consistente Structuur**: Mijn code is netjes gestructureerd met consistente inspringing, wat betekent dat het gemakkelijk te lezen en te begrijpen is.
 
 **Comments**: Voeg commentaar toe aan de code om te verklaren/uit te leggen wat het doet. Dit helpt jou en andere om je code te begrijpen.
 
+**Juiste Benamingen**: Ik heb logische en duidelijke namen gegeven aan classes en id's, waardoor het gemakkelijker is om te begrijpen waar elk element voor staat en hoe het wordt gebruikt in de code.
+</details>
+
+### principes
+<details>
+**Toegankelijkheid**: Ik heb ervoor gezorgd dat mijn code toegankelijk is voor mensen met verschillende niveaus van vaardigheden en beperkingen, zodat iedereen de inhoud kan gebruiken en begrijpen.
+
+2. **Progressive Enhancement**: Mijn code is opgebouwd met progressieve verbetering, wat betekent dat het begint met een core functionality en vervolgens geleidelijk verbetert voor gebruikers met geavanceerdere browsers of devices.
+
+**Responsiveness**: Mijn code is responsief, wat betekent dat het zich aanpast aan verschillende schermformaten en apparaten, zodat gebruikers een goede ervaring hebben, ongeacht of ze een telefoon, tablet of desktop gebruiken.
+
+**DRY Code**: Ik heb 'Don't Repeat Yourself' (DRY) principes toegepast, wat betekent dat ik herhaling in mijn code heb geminimaliseerd door herbruikbare componenten te gebruiken en code te minimaliseren waar mogelijk.
+
+**Nesting**: Ik heb de juiste mate van nesting gebruikt in mijn code om een goede structuur te behouden. 
+</details>
 
 ***
 ### `Ik heb allereerst een server opgezet en gestart. Hiervoor heb ik een paar stappen ondernomen`;
