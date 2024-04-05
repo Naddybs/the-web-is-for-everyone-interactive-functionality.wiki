@@ -3,3 +3,18 @@
 In deze fase heb ik de code stap voor stap uitgelegd, waarbij ik diep inga op de interactie en het maken van een POST verzoek. Ik heb er uiteindelijk voor gezorgd dat de code en het design zijn afgestemd op de verschillende lagen van Progressive Enhancement. Dit betekent dat ik nadat ik me meer heb verdiept op progressive enhancement ik eerst een HTML structuur heb gemaakt, vervolgens een CSS stijl heb toegevoegd met daarin de beoordelingssectie weergegeven, en daarna een stap verder ben gegaan door deze sectie te tonen en te verbergen met behulp van een knop. Ik heb ervoor gezorgd dat zelfs als een gebruiker geen JavaScript heeft ingeschakeld op zijn browser of apparaat, hij nog steeds een beoordeling kan achterlaten doordat de sectie standaard wordt weergegeven. 
 
 ***
+Ik heb allereerst een server opgezet en gestart. Hiervoor heb ik een paar stappen ondernomen;
+* Importeren van Express:
+Hier importeer je het npm pakket express, wat nodig is om een webserver te maken in Node.js.
+* Creëren van een Express app:
+Hier maak je een nieuwe Express applicatie aan, die fungeert als je server.
+* Instellen van de View Engine:
+Hier stel je in dat je server de ejs-template-engine moet gebruiken voor het renderen van dynamische HTML-pagina's.
+* Gebruik maken van Statische Bestanden:
+Hier geef je aan dat de server de 'public' map moet gebruiken voor het serveren van statische bestanden zoals CSS en afbeeldingen.
+* Het Parsen van Request Data:
+Dit stelt de server in om gemakkelijker te werken met request data, zoals gegevens die zijn verzonden via formulieren.
+* De poort instellen om je server op te starten
+
+In deze "wiki" leg ik uitgebreider uit hoe ik dit doe en wat alles inhoudt.
+
