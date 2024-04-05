@@ -4,3 +4,8 @@ Ik ben begonnen met het ontwerpen van een webpagina met functionaliteit om beoor
 
 ***
 <img width="900" alt="Schermafbeelding 2024-04-05 om 02 00 33" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/5b0d4f1f-c5dd-422c-988c-7a75aa5f06c1">
+
+<img width="700" alt="Schermafbeelding 2024-04-05 om 02 02 59" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/091f47d7-0d3a-4ef8-bda1-8d0c9a7c5168">
+
+
+<img width="700" alt="Schermafbeelding 2024-04-05 om 02 03 25" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/264ea4aa-d1ae-40cf-86a7-25e7c02fedd5">
