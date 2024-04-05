@@ -38,7 +38,9 @@ fetchJson(apiUrl).then((apiData) => {
 ### Array voor Beoordelingen Aanmaken:
 
 ``` javascript
-const algemeen = [];
+// hiermee maak je een array aan waarin je de beoordelingen van de gebruiker opslaat
+// deze array wordt gebruikt om de beoordelingen van de gebruiker te tonen op de pagina
+const algemeen = [] 
 ```
 **Hier maak ik een lege array genaamd 'algemeen' aan om de beoordelingen van gebruikers op te slaan.**
 
