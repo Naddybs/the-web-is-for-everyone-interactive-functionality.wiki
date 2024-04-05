@@ -28,5 +28,9 @@ fetchJson(apiUrl).then((apiData) => {
     console.log(apiData);
 });
 ```
-Hier haal ik de gegevens op van een externe API met behulp van de fetchJson functie. Vervolgens log ik de verkregen data in de console.
+**Hier haal ik de gegevens op van een externe API met behulp van de fetchJson functie. Vervolgens log ik de verkregen data in de console.**
 
+1. Je importeert de functie fetchJson uit een apart bestand genaamd 'fetch-json.js', dat zich bevindt in de 'helpers' map van mijn project.
+2. Vervolgens definieer je een URL (apiUrl) voor een specifieke API endpoint, waarvan het de JSON gegevens moet retourneren.
+3. Dan roep je de functie fetchJson aan met de apiUrl. Deze functie stuurt een HTTP verzoek naar de opgegeven URL en retourneert de gegevens als JSON.
+4. De .then() gebruik je om de gegevens te verwerken zodra ze beschikbaar zijn. Binnen deze functie log ik daarna de verkregen gegevens (apiData) in de console.
