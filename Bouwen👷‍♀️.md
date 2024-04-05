@@ -35,4 +35,29 @@ fetchJson(apiUrl).then((apiData) => {
 3. Dan roep je de functie fetchJson aan met de apiUrl. Deze functie stuurt een HTTP verzoek naar de opgegeven URL en retourneert de gegevens als JSON.
 4. De .then() gebruik je om de gegevens te verwerken zodra ze beschikbaar zijn. Binnen deze functie log ik daarna de verkregen gegevens (apiData) in de console.
 
+### Array voor Beoordelingen Aanmaken:
+
+``` javascript
+Copy code
+const algemeen = [];
+```
+**Hier maak ik een lege array genaamd 'algemeen' aan om de beoordelingen van gebruikers op te slaan.**
+
+### Route voor Homepagina Definiëren:
+
+``` javascript
+Copy code
+app.get('/', function (request, response) {
+    fetchJson(apiUrl).then((apiData) => {
+        response.render('index.ejs', { houses: apiData.data.houses, algemeen: algemeen });
+    });
+});
+```
+**Ik definieer een route voor de homepagina waarbij ik de verkregen data van de API doorgeef aan de EJS template om deze te renderen.**
+
+1. Hier definieer je een route voor de homepagina ('/'). Wanneer een gebruiker naar de homepagina navigeert, wordt deze functie uitgevoerd.
+2. Binnen deze functie roep je de fetchJson functie aan om gegevens op te halen van de externe API en vervolgens render je de index.ejs met deze gegevens.
+3. Je geeft de verkregen huizen en de 'algemeen' array door aan de template, zodat deze informatie kan worden gebruikt bij het renderen van de pagina.
+
+
 
