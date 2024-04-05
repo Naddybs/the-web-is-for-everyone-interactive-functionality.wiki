@@ -6,14 +6,6 @@ Tijdens deze fase heb ik mijn website getest om ervoor te zorgen dat deze goed w
 Tijdens deze fase heb ik gebruik gemaakt van de browserstack extensie om mijn website te testen op verschillende apparaten met verschillende browsers en versies. Dit is een belangrijke stap om ervoor te zorgen dat mijn website goed functioneert en er consistent uitziet op verschillende platformen. 
 > This is the moment i was humbled..
 
-
-
-**`Probleem identificeren door het testen`**
-Toen ik begon met het bouwen en testen van mijn website, realiseerde ik me dat de functionaliteit die ik wilde implementeren, niet zou werken op browsers die geen JavaScript ondersteunen. Dit betekende dat sommige gebruikers het hoofddoel van mijn website niet zouden kunnen bereiken. Dit realiseerde ik me nadat ik mijn website opende op een ander toestel en ik erachter kwam dat mijn site opeens geen inhoud meer had.. (zie bouwfase voor oplossing)
-
-<img width="600" alt="Schermafbeelding 2024-04-05 om 04 00 47" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/2bfa0c2e-c134-4871-8b59-1a46dbec39ec">
-
-Thats when it all became clear to me why we do this...
 ### Resultaten
 Een van de resultaten die ik kreeg was bijvoorbeeld van `Chrome 49 op Windows XP`. Hier ontdekte ik dat JavaScript niet werd ondersteund. Dit betekende dat de interactieve functionaliteit van de website niet beschikbaar was voor gebruikers op dit specifieke apparaat en browser combinatie. Dit had ook invloed op de weergave van de input gegevens, omdat ik deze functionaliteit ook met JavaScript had gebouwd. Hoewel POST verzoeken nog steeds werkten en gegevens konden worden verzonden en ontvangen door de server, was de lay out van de website niet correct.
 
@@ -45,8 +37,17 @@ Een van de resultaten die ik kreeg was bijvoorbeeld van `Chrome 49 op Windows XP
 <img width="1440" alt="Schermafbeelding 2024-04-05 om 05 07 18" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/f5d8c3a7-8e38-4666-9a76-f4a078b079fd">
 <img width="1440" alt="Schermafbeelding 2024-04-05 om 05 07 31" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/5e768f25-3663-4507-8d28-b6ee2ce6600a">
 </details>
+
+**`Probleem identificeren door het testen`**
+Toen ik begon met het bouwen en testen van mijn website, realiseerde ik me dat de functionaliteit die ik wilde implementeren, niet zou werken op browsers die geen JavaScript ondersteunen. Dit betekende dat sommige gebruikers het hoofddoel van mijn website niet zouden kunnen bereiken. Dit realiseerde ik me nadat ik mijn website opende op een ander toestel en ik erachter kwam dat mijn site opeens geen inhoud meer had.. (zie bouwfase voor oplossing)
+
+<img width="600" alt="Schermafbeelding 2024-04-05 om 04 00 47" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/2bfa0c2e-c134-4871-8b59-1a46dbec39ec">
+
+Thats when it all became clear to me why we do this...
+
 ***
-## Browser element support- using 'can i use'
+## `Browser element support- using 'can i use'`
+
 <details><summary>resultaten</summary>
 <img width="1440" alt="Schermafbeelding 2024-04-02 om 13 50 50" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/9dce91bf-104a-468c-8ce8-2920693d6f81">
 <img width="1440" alt="Schermafbeelding 2024-03-25 om 11 51 15" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/de3b0cb8-3f0b-4243-b9ef-6187ff3b9476">
