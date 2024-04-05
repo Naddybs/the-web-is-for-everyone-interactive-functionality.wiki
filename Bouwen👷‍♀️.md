@@ -16,7 +16,9 @@ Hier geef je aan dat de server de 'public' map moet gebruiken voor het serveren 
 Dit stelt de server in om gemakkelijker te werken met request data, zoals gegevens die zijn verzonden via formulieren.
 * `De poort instellen om je server op te starten`
 
-### fetchJson Importeren en Gebruiken:
+***
+
+### `fetchJson Importeren en Gebruiken`:
 
 ``` javascript
 import fetchJson from './helpers/fetch-json.js';
@@ -38,7 +40,8 @@ fetchJson(apiUrl).then((apiData) => {
 4. De .then() gebruik je om de gegevens te verwerken zodra ze beschikbaar zijn. Binnen deze functie log ik daarna de verkregen gegevens (apiData) in de console.
 
 </details>
-### Array voor Beoordelingen Aanmaken:
+
+### `Array voor Beoordelingen Aanmaken:`
 
 ``` javascript
 // hiermee maak je een array aan waarin je de beoordelingen van de gebruiker opslaat
@@ -47,7 +50,7 @@ const algemeen = []
 ```
 **Hier maak ik een lege array genaamd 'algemeen' aan om de beoordelingen van gebruikers op te slaan.**
 
-### Route voor Homepagina Definiëren:
+### `Route voor Homepagina Definiëren`:
 
 ``` javascript
 app.get('/', function (request, response) {
@@ -67,7 +70,7 @@ app.get('/', function (request, response) {
 
 </details>
 
-### POST Request voor Beoordelingen Verwerken:
+### `POST Request voor Beoordelingen Verwerken`:
 
 ``` javascript
 app.post('/', (req, res) => {
@@ -96,7 +99,7 @@ app.post('/', (req, res) => {
 <img width="800" alt="Schermafbeelding 2024-04-05 om 04 35 22" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/04620640-a2db-4bb8-8fe7-1121ace7dd82">
 
 
-## Index.ejs 
+## `Index.ejs `
 
 ``` HTML
     <section class="ranking-field">
@@ -138,7 +141,7 @@ app.post('/', (req, res) => {
 
 ***
 
-### Beoordelingsresultaten weergeven, if else statement
+### `Beoordelingsresultaten weergeven, if else statement`
 **Dit stukje code zorgt ervoor dat beoordelingen worden weergegeven op de pagina, indien beschikbaar, en anders wordt een melding getoond dat er geen beoordelingen zijn ingevoerd.**
 ``` HTML
     <article class="uitkomsten-beoordeling">
@@ -171,7 +174,7 @@ app.post('/', (req, res) => {
 <img width="903" alt="Schermafbeelding 2024-04-05 om 04 18 11" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/c9fb376f-8d98-4dd0-bab1-ed7cfd532048">
 
 ***
-### JavaScript, interactieve beoordelingsfunctionaliteit 
+### `JavaScript, interactieve beoordelingsfunctionaliteit `
 
 **Deze code zorgt ervoor dat wanneer je op een knop klikt om een beoordeling toe te voegen, de sectie met de sliders voor die beoordelingen verschijnt. En wanneer je een slider beweegt, wordt de waarde ervan direct bijgewerkt. Zo kun je gemakkelijk de beoordelingen toevoegen en aanpassen voor elk huis.**
 
