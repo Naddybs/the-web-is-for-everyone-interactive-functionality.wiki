@@ -1,7 +1,9 @@
 Welcome to the the-web-is-for-everyone-interactive-functionality wiki!
 
 Navigeer door deze wiki heen!
-
+- [Analyseren](https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/wiki/Analyseren)
+- [Ontwerpen👩‍🎨](https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen%F0%9F%91%A9%E2%80%8D%F0%9F%8E%A8)
+- [Bouwen👷‍♀️](https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/wiki/Bouwen%F0%9F%91%B7%E2%80%8D%E2%99%80%EF%B8%8F)
 
 ### Definitions of done
 
