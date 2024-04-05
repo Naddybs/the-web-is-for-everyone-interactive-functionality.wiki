@@ -1,5 +1,5 @@
 # Testfase gebruiksvriendelijkheid
-Tijdens deze fase heb ik mijn website getest om ervoor te zorgen dat deze goed werkt en gebruiksvriendelijk is. Ik heb usertests uitgevoerd om feedback te verzamelen en eventuele problemen op te lossen. Ik wilde er ook voor zorgen dat de website goed werkt op verschillende apparaten en browsers, inclusief oudere versies. 
+Tijdens deze fase heb ik mijn website getest om ervoor te zorgen dat deze goed werkt en gebruiksvriendelijk is. Ik heb een code design review gehouden om feedback te verzamelen en eventuele problemen op te lossen. Ik wilde er ook voor zorgen dat de website goed werkt op verschillende apparaten en browsers, inclusief oudere versies. 
 
 ***
 ## Browser compatibility- introducing browser stack
