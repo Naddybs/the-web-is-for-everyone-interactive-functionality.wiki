@@ -190,22 +190,22 @@ document.querySelectorAll('.slider').forEach(slider => {
 ```
 Hier is de uitleg van de JavaScript-code die betrokken is bij het beheren van de beoordelingssectie en het bijwerken van de waarden:
 
-1. **Selecteren van alle ranking buttons**:
+1. ### `Selecteren van alle ranking buttons`:
    - Hier worden alle elementen geselecteerd die de class "ranking-button" hebben. Dit zijn de knoppen waarmee je een beoordeling aan een huis kunt toevoegen.
    - Voor elk van deze knoppen wordt een event listener toegevoegd die reageert op een click- event.
 
-2. **Toevoegen van een event listener voor elke knop**:
+2. ### `Toevoegen van een event listener voor elke knop`:
    - Voor elke knop wordt een event listener toegevoegd die reageert op een click- event.
    - Wanneer er dan op een knop wordt geklikt, wordt er gezocht naar de sectie die het dichtst bij de knop ligt. Dit is de sectie waarin zowel de knop als de beoordelingssectie zich bevinden.
    - Vervolgens wordt de ranking section die direct na de parent section komt, geselecteerd en een specifieke class aan toegevoegd om deze te tonen of te verbergen.
 
 ***
 
-3. **Selecteren van alle sliders**:
+3. ### `Selecteren van alle sliders`:
    - Hier worden alle sliders geselecteerd. Dit zijn de input elementen waarmee je de beoordelingen kunt instellen (bijv. algemene beoordeling, locatie, prijs, etc.).
    - Voor elke slider wordt een event listener toegevoegd die reageert op een invoer gebeurtenis.
 
-4. **Toevoegen van een event listener voor elke slider**:
+4. ### `Toevoegen van een event listener voor elke slider`:
    - Voor elke slider wordt een event listener toegevoegd die reageert op een invoergebeurtenis, wat betekent dat de actie wordt geactiveerd wanneer de waarde van de slider verandert.
    - Wanneer de waarde van een slider verandert, wordt de tekst van het element dat direct naast de slider staat bijgewerkt om de nieuwe waarde weer te geven.
 
