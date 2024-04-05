@@ -75,7 +75,7 @@ app.post('/', (req, res) => {
 
 ## Index.ejs 
 
-```I ndex.ejs
+``` HTML
     <section class="ranking-field">
         <article class="beoordeling">
             <h3>Beoordeel dit huis</h3>
