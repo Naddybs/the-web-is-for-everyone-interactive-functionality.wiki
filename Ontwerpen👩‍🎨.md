@@ -18,3 +18,8 @@ Ik ben begonnen met het ontwerpen van een webpagina met functionaliteit om beoor
 
 <img width="500" alt="Schermafbeelding 2024-04-05 om 06 51 16" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/622c3b22-a29e-4715-b9ad-ee7f615c437e">
 
+## Sprint 10 opzet beginnende schetsen
+
+<img width="665" alt="Schermafbeelding 2024-04-19 om 11 37 35" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/4a471755-7dee-4c2d-a5db-f96cfb61fbf6">
+
+<img width="700" alt="Schermafbeelding 2024-04-19 om 11 40 25" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/a184142f-fbca-4bbf-b63d-89a31c12068d">
