@@ -22,4 +22,7 @@ Ik ben begonnen met het ontwerpen van een webpagina met functionaliteit om beoor
 
 <img width="665" alt="Schermafbeelding 2024-04-19 om 11 37 35" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/4a471755-7dee-4c2d-a5db-f96cfb61fbf6">
 
+<img width="486" alt="Schermafbeelding 2024-04-19 om 11 42 29" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/14948618-2bac-4da8-b073-a0840138b189">
+
+
 <img width="1000" alt="Schermafbeelding 2024-04-19 om 11 40 25" src="https://github.com/Naddybs/the-web-is-for-everyone-interactive-functionality/assets/144009698/a184142f-fbca-4bbf-b63d-89a31c12068d">
